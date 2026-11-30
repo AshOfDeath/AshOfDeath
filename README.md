@@ -1,4 +1,6 @@
-## I’m a 3rd Year MSc Mathematics student interested in building a career in the financial industry. My studies have included probability, statistics, programming and financial mathematics, and I’m keen to keep developing my analytical and technical skills.
+## Hello there, my name is Aaron
+
+I’m a 3rd Year MSc Mathematics student interested in building a career in the financial industry. My studies have included probability, statistics, programming and financial mathematics, and I’m keen to keep developing my analytical and technical skills.
 
 I’m currently working on my 3rd year of University Studying MSc Mathematics.
 I'm in the process of learning Financial Mathematics I & II, Markov Chains & Applications which cover the following:
