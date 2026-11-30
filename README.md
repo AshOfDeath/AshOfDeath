@@ -1,12 +1,14 @@
-## Hi there 👋
+## I’m a 3rd Year MSc Mathematics student interested in building a career in the financial industry. My studies have included probability, statistics, programming and financial mathematics, and I’m keen to keep developing my analytical and technical skills.
 
+I’m currently working on my 3rd year of University Studying MSc Mathematics.
+I'm in the process of learning Financial Mathematics I & II, Markov Chains & Applications which cover the following:
 <!--
 **AshOfDeath/AshOfDeath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
+- 🔭 I’m currently working on my 3rd year of University Studying MSc Mathematics
+- 🌱 I’m currently learning Financial Mathematics I & II, Markov Chains & Applications
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
