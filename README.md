@@ -4,6 +4,9 @@ I’m a 3rd Year MSc Mathematics student interested in building a career in the 
 
 I’m currently working on my 3rd year of University Studying MSc Mathematics.
 I'm in the process of learning Financial Mathematics I & II, Markov Chains & Applications which cover the following:
+Forward Contracts, European Options, Utility Functions, Binomial Models, Stochastic Processes & Brownian motion, Brownian motion and log-normal processes, Ito's Formula & Stochastic Differential Equations, Risk-Neutral Valuation under the log-normal  + Properties of Black-Scholes Formula
+Simple Random Process techniques, Poisson Processes, Renewal Processes, Introduction to Markov Chains, Further Markov Chains, Introduction to Bayesian Inference, Further Bayesian Inference, Introduction to Monte Carlo Methods, Further Monte Carlo Methods
+
 <!--
 **AshOfDeath/AshOfDeath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
