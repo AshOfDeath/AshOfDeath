@@ -1,10 +1,9 @@
 # Hello there, I'm Aaron Sisodia-Hammond 👋
-I'm a 3rd-year MSci Mathematics student at Royal Holloway, University of London, interested in building a career in the financial industry. My studies cover probability, statistics, programming and financial mathematics, and I'm keen to keep developing my analytical and technical skills.
-This year's modules include:
+I'm a 3rd-year MSci Mathematics student at Royal Holloway, University of London, interested in building a career in the financial industry. My relevant studies cover probability, statistics, programming and financial mathematics, and I'm keen to keep developing my analytical and technical skills.
 ## Financial Mathematics: 
-Forward Contracts, European Options, Utility Functions, Binomial Models, Stochastic Processes & Brownian Motion, Log-normal Processes, Itô's Formula & SDEs, Risk-Neutral Valuation and the Black–Scholes Formula
+Forward Contracts, European Options, Utility Functions, Binomial Models, Stochastic Processes & Brownian Motion, Log-normal Processes, Itô's Formula & SDEs, Risk-Neutral Valuation and the Black–Scholes Formula.
 ## Markov Chains & Applications: 
-Simple Random Process techniques, Poisson and Renewal Processes, Markov Chains, Bayesian Inference, Monte Carlo Methods, 
+Simple Random Process techniques, Poisson and Renewal Processes, Markov Chains, Bayesian Inference, Monte Carlo Methods.
 ## Projects: 
 Brownian_motion: Is a Python simulation of probability distributions and Brownian motion, comparing simulated behaviour with theory across 10,000 paths.
 
